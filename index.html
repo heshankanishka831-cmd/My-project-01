@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heshan Menikge - Personal Profile</title>
+<meta name="description" content="Personal portfolio of Heshan Menikge, IT undergraduate, web & app developer.">
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/482716d08a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- Header -->
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="Images/image2.png" class="logo" alt="Logo">
+            <ul>
+                <li><a href="#header">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Services">Service</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <i class="fa-solid fa-list" onclick="openmenu()"></i>
+        </nav>
+
+        <div class="header-text">
+            <p>IT Undergraduate</p>
+            <h1>Hi I'm <span>Heshan Menikge</span><br>Sri Lanka</h1>
+        </div>
+    </div>
+</div>
+
+<!-- Side Menu -->
+<div id="sidemenu">
+    <i class="fa-solid fa-circle-xmark close-btn" onclick="closemenu()"></i>
+    <a href="#header" onclick="closemenu()">Home</a>
+    <a href="#About" onclick="closemenu()">About</a>
+    <a href="#Services" onclick="closemenu()">Service</a>
+    <a href="#portfolio" onclick="closemenu()">Portfolio</a>
+    <a href="#contact" onclick="closemenu()">Contact</a>
+</div>
+
+<!-- About -->
+<div id="About">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="Images/image3.png" alt="About Me">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>
+                    My name is Heshan. I’m an undergraduate student studying IT.
+                    I’m passionate about technology, coding, and learning new skills.
+                    I enjoy working on small projects and improving myself.
+                </p>
+
+                <div class="tab-title">
+                    <p class="tab-links active-link" onclick="opentab(event,'skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab(event,'experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab(event,'education')">Education</p>
+                </div>
+
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>UI/UX</span><br>Designing web & app interfaces</li>
+                        <li><span>Web Development</span><br>HTML, CSS, JavaScript</li>
+                        <li><span>App Development</span><br>Android / iOS</li>
+                    </ul>
+                </div>
+
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>Internship</span><br>Web development project</li>
+                        <li><span>Freelance</span><br>Small apps & websites</li>
+                    </ul>
+                </div>
+
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>University</span><br>SLIIT</li>
+                        <li><span>Degree</span><br>IT Undergraduate</li>
+                        <li><span>Courses</span><br>IBM & Amazon (Coursera)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Services -->
+<div id="Services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Design</h2>
+                <p>Modern and responsive websites</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-paint-brush"></i>
+                <h2>UI/UX Design</h2>
+                <p>User-friendly interfaces</p>
+            </div>
+            <div>
+                <i class="fa-brands fa-app-store-ios"></i>
+                <h2>App Design</h2>
+                <p>Mobile app development</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+ <!-- ----------portfolio------------ -->
+     <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="Images/image4" >
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>The app connects you yo the talented people around the world.
+                            Download it from paly store</p>
+                            <a href="#"><i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="Images/image4" >
+                    <div class="layer">
+                        <h3>Music App</h3>
+                        <p>The app connects you yo the talented people around the world.
+                            Download it from paly store</p>
+                            <a href="#"><i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="Images/image4" >
+                    <div class="layer">
+                        <h3>Online Shopping  App</h3>
+                        <p>The app connects you yo the talented people around the world.
+                            Download it from paly store</p>
+                            <a href="#"><i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#"class="btn">See more</a>
+        </div>
+     </div>
+
+
+<!-- Contact -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i> heshanakanishka831@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> 077-5776158</p>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/16mCgZht3D/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/_heshan_06_?igsh=MTlqd2lwaXM3bTlmeg=="><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/heshan-menikge-9310a4319"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+
+                <a href="Images/my CV.pdf" download class="btn btn2">Download CV</a>
+            </div>
+
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text"name = "Name"placeholder="Your Name" required>
+                    <input type="email" name="Email"placeholder="Your Email" required>
+                    <textarea name="Message"rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg">Ask a question</span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2026 Heshan Menikge. All Rights Reserved. Thank you for visiting my website <i class="fa-solid fa-heart"></i></p>
+    </div>
+</div>
+
+<!-- Tab Script -->
+<script>
+function opentab(e, tabname){
+    let tablinks = document.getElementsByClassName("tab-links");
+    let tabcontents = document.getElementsByClassName("tab-contents");
+
+    for(let t of tablinks){ t.classList.remove("active-link"); }
+    for(let c of tabcontents){ c.classList.remove("active-tab"); }
+
+    e.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
+
+// Side Menu Script
+var sidemenu = document.getElementById("sidemenu");
+function openmenu() {
+    sidemenu.style.right = "0";
+}
+function closemenu() {
+    sidemenu.style.right = "-250px";
+}
+</script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzOZHYkRVeuVsWqVNOusiPvdB0VyydUuT3ZheZWVd57cgJfH9vIm_SXUD5orRVZrqCS/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>
