@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heshan Kanishka Menikge - CV</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+    color: #334155;
+    background: #f8fafc;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 8.5in;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    border-top: 6px solid #174A7A;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.header-left {
+    flex: 1;
+}
+
+.name {
+    font-size: 28px;
+    font-weight: 800;
+    color: #0D1728;
+    letter-spacing: -0.5px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.contact-info {
+    font-size: 11px;
+    color: #64748b;
+    margin-bottom: 4px;
+    font-weight: 500;
+}
+
+.contact-info a {
+    color: #174A7A;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.contact-info span {
+    margin: 0 8px;
+    color: #cbd5e1;
+}
+
+.header-right {
+    text-align: center;
+    margin-left: 20px;
+    flex-shrink: 0;
+}
+
+.qr-code {
+    width: 76px;
+    height: 76px;
+    border: 1px solid #e2e8f0;
+    padding: 2px;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.qr-label {
+    font-size: 8px;
+    color: #64748b;
+    margin-top: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.section-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #174A7A;
+    background: rgba(23, 74, 122, 0.06);
+    padding: 6px 12px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border-left: 3px solid #174A7A;
+}
+
+.entry {
+    margin-bottom: 10px;
+}
+
+.entry:last-child {
+    margin-bottom: 0;
+}
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.entry-title {
+    font-weight: 700;
+    color: #0D1728;
+    font-size: 12px;
+}
+
+.entry-subtitle {
+    font-size: 11px;
+    color: #64748b;
+    font-style: italic;
+}
+
+.entry-date {
+    font-size: 11px;
+    color: #174A7A;
+    font-weight: 600;
+}
+
+.entry-text {
+    font-size: 11px;
+    color: #475569;
+    line-height: 1.4;
+    margin-top: 2px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 20px;
+    font-size: 11px;
+}
+
+.skill-item {
+    display: flex;
+    align-items: flex-start;
+}
+
+.skill-category {
+    font-weight: 700;
+    color: #0D1728;
+    min-width: 90px;
+    margin-right: 10px;
+}
+
+.skill-list {
+    flex: 1;
+    color: #475569;
+}
+
+.cert-item {
+    font-size: 11px;
+    margin-bottom: 4px;
+    color: #475569;
+}
+
+.cert-item:last-child {
+    margin-bottom: 0;
+}
+
+.cert-title {
+    font-weight: 700;
+    color: #0D1728;
+}
+
+@media print {
+    body {
+        padding: 0;
+        background: #fff;
+    }
+    
+    .container {
+        max-width: 100%;
+        box-shadow: none;
+        padding: 0;
+        border-radius: 0;
+        border-top: none;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header with Name and QR Code link -->
+    <div class="header">
+        <div class="header-left">
+            <div class="name">Heshan Kanishka Menikge</div>
+            <div class="contact-info">
+                Kandy, Central Province, Sri Lanka
+                <span>|</span>
+                +94 77 577 6158
+                <span>|</span>
+                <a href="mailto:heshankanishka831@gmail.com">heshankanishka831@gmail.com</a>
+            </div>
+            <div class="contact-info">
+                <a href="https://github.com/heshankanishka831-cmd" target="_blank">github.com/heshankanishka831-cmd</a>
+                <span>|</span>
+                <a href="https://www.linkedin.com/in/heshan-menikge" target="_blank">linkedin.com/in/heshan-menikge</a>
+                <span>|</span>
+                <a href="https://my-project-01-three.vercel.app/" target="_blank">my-project-01-three.vercel.app</a>
+            </div>
+        </div>
+        <div class="header-right">
+            <img class="qr-code" src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://my-project-01-three.vercel.app/" alt="Portfolio QR Code">
+            <div class="qr-label">Scan Portfolio</div>
+        </div>
+    </div>
+
+    <!-- Professional Summary -->
+    <div class="section-title">Professional Summary</div>
+    <div class="entry-text">
+        Motivated IT Undergraduate with hands-on technical skills in full-stack web development, mobile application development, and backend systems. Experienced in MERN stack, Java, Spring Boot, Laravel, and relational/non-relational databases. Detail-oriented developer with solid understanding of OOP principles, system architecture, and API testing. Committed to writing clean, maintainable code and solving complex software engineering challenges in internship roles.
+    </div>
+
+    <!-- Education -->
+    <div class="section-title">Education</div>
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title">BSc (Hons) in Information Technology</div>
+            <div class="entry-date">2024 – Present</div>
+        </div>
+        <div class="entry-subtitle">Sri Lanka Institute of Information Technology (SLIIT)</div>
+        <div class="entry-text">Year 3, Semester 1 | Specialization: Information Technology | Expected Graduation: 2028</div>
+    </div>
+
+    <!-- Technical Skills -->
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+        <div class="skill-item">
+            <div class="skill-category">Languages:</div>
+            <div class="skill-list">Java, JavaScript, Python, PHP, C, HTML5, CSS3</div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-category">Frameworks:</div>
+            <div class="skill-list">React.js, React Native, Node.js, Express.js, Spring Boot, Java Servlet, JSP, Laravel</div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-category">Databases:</div>
+            <div class="skill-list">MySQL, MongoDB</div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-category">SE Concepts:</div>
+            <div class="skill-list">OOP, CRUD Operations, MVC Architecture, Authentication, JWT</div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-category">APIs & Web:</div>
+            <div class="skill-list">RESTful APIs, MERN Stack, Responsive Web Design</div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-category">Networking:</div>
+            <div class="skill-list">Networking Fundamentals, HTTP/HTTPS, Client-Server Architecture</div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-category">Tools & IDEs:</div>
+            <div class="skill-list">Git, GitHub, Postman, VS Code, Vercel</div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-category">Testing & Debug:</div>
+            <div class="skill-list">API Testing, Debugging, Error Handling</div>
+        </div>
+    </div>
+
+    <!-- Experience / Projects -->
+    <div class="section-title">Key Academic Projects</div>
+    
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title">Vehicle Service Management System</div>
+            <div class="entry-subtitle">Full-Stack Individual Project</div>
+        </div>
+        <div class="entry-text">
+            <strong>Technologies:</strong> React.js, Laravel, MySQL, JavaScript. Built a service management system automating appointment bookings, job card assignment, real-time status tracking for clients, invoicing, and spare parts inventory management.
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title">Rental Management System</div>
+            <div class="entry-subtitle">Full-Stack Group Project (Role: Branch & Inventory Management)</div>
+        </div>
+        <div class="entry-text">
+            <strong>Technologies:</strong> React.js, Node.js, Express.js, MongoDB. Developed a property rental platform. Designed backend RESTful APIs to synchronize assets across branches and built responsive user dashboards to manage tenancy agreements and digital billing.
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title">Rental System Mobile Application</div>
+            <div class="entry-subtitle">Mobile Application Project</div>
+        </div>
+        <div class="entry-text">
+            <strong>Technologies:</strong> React Native, Expo Go, Node.js, Express.js, MongoDB. Created a cross-platform mobile client for tenancy portals. Implemented biometric auth, local storage caching, support ticket filing, and camera/upload integration.
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title">Lanka E-Passport Issuing System</div>
+            <div class="entry-subtitle">Group Project (Role: eLogistics Module)</div>
+        </div>
+        <div class="entry-text">
+            <strong>Technologies:</strong> Java Servlets, MySQL, HTML, CSS, JavaScript. Designed a secure portal for document verification and application processing. Engineered the logistics workflow to track citizen passport booklet status from creation to shipment.
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title">Online Course Recommendation System</div>
+            <div class="entry-subtitle">AI & Machine Learning Project</div>
+        </div>
+        <div class="entry-text">
+            <strong>Technologies:</strong> Python, Pandas, NumPy, Scikit-learn. Formulated an recommendation engine analyzing student profiles to suggest course structures. Evaluated classifier algorithms and achieved a verified <strong>Decision Tree accuracy of 92.56%</strong>.
+        </div>
+    </div>
+
+    <!-- Extra-Curricular -->
+    <div class="section-title">Extra-Curricular Activities</div>
+    <div class="entry-text">
+        <strong>SLIIT Rugby Team member:</strong> Develop discipline, quick decision-making under pressure, and collaborative teamwork skills through athletic tournaments and high-stakes matches representing the university.
+    </div>
+
+    <!-- Certifications -->
+    <div class="section-title">Certifications</div>
+    <div class="cert-item"><span class="cert-title">Technical Support Fundamentals</span> – Google (Coursera)</div>
+    <div class="cert-item"><span class="cert-title">Programming with Java</span> – Amazon Fulfillment Technologies & Robotics (Coursera)</div>
+    <div class="cert-item"><span class="cert-title">Introduction to Software Engineering</span> – IBM (Coursera)</div>
+
+</div>
+
+</body>
+</html>

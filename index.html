@@ -1,230 +1,919 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Heshan Menikge - Personal Profile</title>
-<meta name="description" content="Personal portfolio of Heshan Menikge, IT undergraduate, web & app developer.">
-<link rel="stylesheet" href="style.css">
-<script src="https://kit.fontawesome.com/482716d08a.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heshan Menikge | Full-Stack Developer & IT Undergraduate</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="Professional portfolio of Heshan Kanishka Menikge, an Information Technology Undergraduate at SLIIT. Aspiring Software Developer specializing in full-stack, web, mobile, and backend systems.">
+    <meta name="keywords" content="Heshan Menikge, Heshan Kanishka Menikge, Full-Stack Developer, Software Developer, SLIIT, React, Node.js, Spring Boot, Laravel, Java, Python, Mobile Developer, Sri Lanka">
+    <meta name="author" content="Heshan Kanishka Menikge">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Heshan Kanishka Menikge | Professional Portfolio">
+    <meta property="og:description" content="Portfolio of Heshan Menikge, showcasing Full-Stack web, mobile, backend, and AI/ML applications.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://my-project-01-three.vercel.app/">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome Icons -->
+    <script src="https://kit.fontawesome.com/482716d08a.js" crossorigin="anonymous"></script>
+    
+    <!-- QRCode.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 </head>
-<body>
+<body class="entry-pending">
 
-<!-- Header -->
-<div id="header">
-    <div class="container">
-        <nav>
-            <img src="Images/image2.png" class="logo" alt="Logo">
-            <ul>
+    <!-- Welcome Entry Screen -->
+    <div id="welcome-screen" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+        <div class="welcome-glow welcome-glow-one" aria-hidden="true"></div>
+        <div class="welcome-glow welcome-glow-two" aria-hidden="true"></div>
+        <div class="welcome-content">
+            <span class="welcome-kicker">WELCOME TO MY PORTFOLIO</span>
+            <h1 id="welcome-title">HESHAN MENIKGE</h1>
+            <p>Information Technology Undergraduate | Aspiring Software Developer</p>
+            <button id="enter-portfolio" class="btn btn-primary" type="button">
+                ENTER PORTFOLIO <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+    <div id="entry-transition" aria-hidden="true"></div>
+
+    <!-- Translucent Navigation Bar -->
+    <nav>
+        <div class="container" style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+            <a href="#header" class="nav-brand">HESHAN MENIKGE</a>
+            <ul id="nav-menu">
                 <li><a href="#header">Home</a></li>
-                <li><a href="#About">About</a></li>
-                <li><a href="#Services">Service</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li>
+                    <a href="public/M H V H K MENIKGE.pdf" download class="btn btn-primary" style="padding: 6px 16px; font-size: 13px; color: #fff; box-shadow: none;">
+                        <i class="fas fa-download"></i> CV
+                    </a>
+                </li>
             </ul>
-            <i class="fa-solid fa-list" onclick="openmenu()"></i>
-        </nav>
-
-        <div class="header-text">
-            <p>IT Undergraduate</p>
-            <h1>Hi I'm <span>Heshan Menikge</span><br>Sri Lanka</h1>
+            <i class="fa-solid fa-bars menu-icon" onclick="openmenu()"></i>
         </div>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <div id="sidemenu">
+        <i class="fa-solid fa-circle-xmark close-btn" onclick="closemenu()"></i>
+        <a href="#header" onclick="closemenu()">Home</a>
+        <a href="#about" onclick="closemenu()">About</a>
+        <a href="#skills" onclick="closemenu()">Skills</a>
+        <a href="#projects" onclick="closemenu()">Projects</a>
+        <a href="#education" onclick="closemenu()">Education</a>
+        <a href="#certifications" onclick="closemenu()">Certifications</a>
+        <a href="#contact" onclick="closemenu()">Contact</a>
+        <a href="public/M H V H K MENIKGE.pdf" download style="color: var(--primary); font-weight: 700;">
+            <i class="fas fa-download"></i> Download CV
+        </a>
     </div>
-</div>
 
-<!-- Side Menu -->
-<div id="sidemenu">
-    <i class="fa-solid fa-circle-xmark close-btn" onclick="closemenu()"></i>
-    <a href="#header" onclick="closemenu()">Home</a>
-    <a href="#About" onclick="closemenu()">About</a>
-    <a href="#Services" onclick="closemenu()">Service</a>
-    <a href="#portfolio" onclick="closemenu()">Portfolio</a>
-    <a href="#contact" onclick="closemenu()">Contact</a>
-</div>
-
-<!-- About -->
-<div id="About">
-    <div class="container">
-        <div class="row">
-            <div class="about-col-1">
-                <img src="Images/image3.png" alt="About Me">
-            </div>
-            <div class="about-col-2">
-                <h1 class="sub-title">About Me</h1>
-                <p>
-                    My name is Heshan. I’m an undergraduate student studying IT.
-                    I’m passionate about technology, coding, and learning new skills.
-                    I enjoy working on small projects and improving myself.
-                </p>
-
-                <div class="tab-title">
-                    <p class="tab-links active-link" onclick="opentab(event,'skills')">Skills</p>
-                    <p class="tab-links" onclick="opentab(event,'experience')">Experience</p>
-                    <p class="tab-links" onclick="opentab(event,'education')">Education</p>
-                </div>
-
-                <div class="tab-contents active-tab" id="skills">
-                    <ul>
-                        <li><span>UI/UX</span><br>Designing web & app interfaces</li>
-                        <li><span>Web Development</span><br>HTML, CSS, JavaScript</li>
-                        <li><span>App Development</span><br>Android / iOS</li>
-                    </ul>
-                </div>
-
-                <div class="tab-contents" id="experience">
-                    <ul>
-                        <li><span>Internship</span><br>Web development project</li>
-                        <li><span>Freelance</span><br>Small apps & websites</li>
-                    </ul>
-                </div>
-
-                <div class="tab-contents" id="education">
-                    <ul>
-                        <li><span>University</span><br>SLIIT</li>
-                        <li><span>Degree</span><br>IT Undergraduate</li>
-                        <li><span>Courses</span><br>IBM & Amazon (Coursera)</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!-- Services -->
-<div id="Services">
-    <div class="container">
-        <h1 class="sub-title">My Services</h1>
-        <div class="services-list">
-            <div>
-                <i class="fa-solid fa-code"></i>
-                <h2>Web Design</h2>
-                <p>Modern and responsive websites</p>
-            </div>
-            <div>
-                <i class="fa-solid fa-paint-brush"></i>
-                <h2>UI/UX Design</h2>
-                <p>User-friendly interfaces</p>
-            </div>
-            <div>
-                <i class="fa-brands fa-app-store-ios"></i>
-                <h2>App Design</h2>
-                <p>Mobile app development</p>
-            </div>
-        </div>
-    </div>
-</div>
-
- <!-- ----------portfolio------------ -->
-     <div id="portfolio">
+    <!-- Hero Section -->
+    <div id="header">
         <div class="container">
-            <h1 class="sub-title">My Work</h1>
-            <div class="work-list">
-                <div class="work">
-                    <img src="Images/image4" >
-                    <div class="layer">
-                        <h3>Social Media App</h3>
-                        <p>The app connects you yo the talented people around the world.
-                            Download it from paly store</p>
-                            <a href="#"><i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i></a>
+            <div class="header-content">
+                <!-- Left Side: Information -->
+                <div class="hero-left">
+                    <span class="hero-subtitle">Information Technology Undergraduate</span>
+                    <h1>Hi, I'm Heshan Kanishka Menikge<span class="highlight">.</span></h1>
+                    <p class="hero-description">Aspiring Software Developer | Full-Stack Development | IT Support Enthusiast</p>
+                    <p class="hero-intro">
+                        Third-year Information Technology undergraduate at SLIIT with hands-on experience building web, mobile, backend, and AI/ML applications.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Projects</a>
+                        <a href="public/M H V H K MENIKGE.pdf" download class="btn btn-secondary">
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                    </div>
+                    
+                    <div class="hero-socials" aria-label="Social links">
+                        <a href="https://github.com/heshankanishka831-cmd" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/heshan-menikge" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span>
+                        </a>
                     </div>
                 </div>
-                <div class="work">
-                    <img src="Images/image4" >
-                    <div class="layer">
-                        <h3>Music App</h3>
-                        <p>The app connects you yo the talented people around the world.
-                            Download it from paly store</p>
-                            <a href="#"><i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i></a>
+                
+                <!-- Right Side: Cover/Hero Image -->
+                <div class="hero-right">
+                    <div class="hero-photo">
+                        <img src="public/images/image1.png" alt="Heshan Kanishka Menikge - Cover Photo" class="profile-img">
                     </div>
                 </div>
-                <div class="work">
-                    <img src="Images/image4" >
-                    <div class="layer">
-                        <h3>Online Shopping  App</h3>
-                        <p>The app connects you yo the talented people around the world.
-                            Download it from paly store</p>
-                            <a href="#"><i class="fa-sharp fa-solid fa-arrow-up-right-from-square"></i></a>
-                    </div>
-                </div>
-            </div>
-            <a href="#"class="btn">See more</a>
-        </div>
-     </div>
-
-
-<!-- Contact -->
-<div id="contact">
-    <div class="container">
-        <div class="row">
-            <div class="contact-left">
-                <h1 class="sub-title">Contact Me</h1>
-                <p><i class="fa-solid fa-paper-plane"></i> heshanakanishka831@gmail.com</p>
-                <p><i class="fa-solid fa-phone"></i> 077-5776158</p>
-
-                <div class="social-icons">
-                    <a href="https://www.facebook.com/share/16mCgZht3D/"><i class="fa-brands fa-facebook"></i></a>
-                    <a href="https://www.instagram.com/_heshan_06_?igsh=MTlqd2lwaXM3bTlmeg=="><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/in/heshan-menikge-9310a4319"><i class="fa-brands fa-linkedin"></i></a>
-                </div>
-
-                <a href="Images/my CV.pdf" download class="btn btn2">Download CV</a>
-            </div>
-
-            <div class="contact-right">
-                <form name="submit-to-google-sheet">
-                    <input type="text"name = "Name"placeholder="Your Name" required>
-                    <input type="email" name="Email"placeholder="Your Email" required>
-                    <textarea name="Message"rows="6" placeholder="Your Message" required></textarea>
-                    <button type="submit" class="btn btn2">Submit</button>
-                </form>
-                <span id="msg">Ask a question</span>
             </div>
         </div>
     </div>
-    <div class="copyright">
-        <p>© 2026 Heshan Menikge. All Rights Reserved. Thank you for visiting my website <i class="fa-solid fa-heart"></i></p>
+
+    <!-- About Section -->
+    <div id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <!-- Left Side: DP Photo -->
+                <div class="about-photo-wrapper">
+                    <img src="public/images/profile-photo.png" alt="Heshan Kanishka Menikge - Profile Picture" class="profile-img-about">
+                </div>
+                
+                <!-- Right Side: Text & Structured Info -->
+                <div class="about-info-wrapper">
+                    <p class="about-intro">
+                        I am currently a Year 3, Semester 1 <strong>BSc (Hons) in Information Technology</strong> student at the 
+                        <strong>Sri Lanka Institute of Information Technology (SLIIT)</strong>.
+                    </p>
+                    <p class="about-text">
+                        I have a passion for creating robust, scalable, and responsive software solutions. Throughout my academic 
+                        journey, I have engaged in various full-stack, backend, mobile application, and machine learning projects, 
+                        gaining expertise across different tech stacks. Beyond software, I'm an active member of the <strong>SLIIT Rugby Team</strong>, 
+                        developing strong teamwork, discipline, and leadership skills.
+                    </p>
+                    
+                    <!-- Structured Quick Facts Cards -->
+                    <div class="about-cards">
+                        <div class="about-card">
+                            <i class="fas fa-university"></i>
+                            <h4>Education</h4>
+                            <p>SLIIT Undergraduate<br>BSc (Hons) IT</p>
+                        </div>
+                        <div class="about-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h4>Expected Graduation</h4>
+                            <p>2028 Specialization<br>Information Technology</p>
+                        </div>
+                        <div class="about-card">
+                            <i class="fas fa-rugby-ball"></i>
+                            <h4>Rugby Team</h4>
+                            <p>SLIIT Rugby Team<br>Athleticism & Teamwork</p>
+                        </div>
+                        <div class="about-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Based In</h4>
+                            <p>Kandy, Central Province<br>Sri Lanka</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Strengths Tags -->
+                    <div class="about-tags">
+                        <span class="about-tag">Software Engineering</span>
+                        <span class="about-tag">Full-Stack Development</span>
+                        <span class="about-tag">Web Development</span>
+                        <span class="about-tag">Mobile Development</span>
+                        <span class="about-tag">Backend Development</span>
+                        <span class="about-tag">Networking</span>
+                        <span class="about-tag">Problem Solving</span>
+                        <span class="about-tag">Teamwork</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
-</div>
 
-<!-- Tab Script -->
-<script>
-function opentab(e, tabname){
-    let tablinks = document.getElementsByClassName("tab-links");
-    let tabcontents = document.getElementsByClassName("tab-contents");
+    <!-- Skills Section -->
+    <div id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            
+            <div class="skills-grid">
+                <!-- Languages -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                    </div>
+                </div>
+                
+                <!-- Frameworks -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-cubes"></i> Frameworks & Libraries</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">React Native</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">Java Servlet</span>
+                        <span class="skill-tag">JSP</span>
+                        <span class="skill-tag">Laravel</span>
+                    </div>
+                </div>
+                
+                <!-- Databases -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                    </div>
+                </div>
+                
+                <!-- Software Engineering -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-gears"></i> Software Engineering</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">OOP</span>
+                        <span class="skill-tag">CRUD Operations</span>
+                        <span class="skill-tag">MVC Architecture</span>
+                        <span class="skill-tag">Authentication</span>
+                        <span class="skill-tag">JWT</span>
+                    </div>
+                </div>
+                
+                <!-- APIs & Development -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-network-wired"></i> APIs & Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">RESTful APIs</span>
+                        <span class="skill-tag">MERN Stack</span>
+                        <span class="skill-tag">Responsive Web Design</span>
+                    </div>
+                </div>
+                
+                <!-- Networking -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-ethernet"></i> Networking</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Networking Fundamentals</span>
+                        <span class="skill-tag">HTTP/HTTPS</span>
+                        <span class="skill-tag">Client-Server Architecture</span>
+                    </div>
+                </div>
+                
+                <!-- Tools -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-screwdriver-wrench"></i> Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Vercel</span>
+                    </div>
+                </div>
+                
+                <!-- Testing & Debugging -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-bug"></i> Testing & Debugging</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">API Testing</span>
+                        <span class="skill-tag">Debugging</span>
+                        <span class="skill-tag">Error Handling</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-    for(let t of tablinks){ t.classList.remove("active-link"); }
-    for(let c of tabcontents){ c.classList.remove("active-tab"); }
+    <!-- Projects Section -->
+    <div id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            
+            <!-- Filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+                <button class="filter-btn" onclick="filterProjects('full-stack', this)">Full-Stack</button>
+                <button class="filter-btn" onclick="filterProjects('web', this)">Web</button>
+                <button class="filter-btn" onclick="filterProjects('mobile', this)">Mobile</button>
+                <button class="filter-btn" onclick="filterProjects('ai-ml', this)">AI / ML</button>
+                <button class="filter-btn" onclick="filterProjects('iot', this)">IoT</button>
+            </div>
+            
+            <!-- Grid (Populated dynamically) -->
+            <div id="projects-grid" class="projects-grid"></div>
+        </div>
+    </div>
 
-    e.currentTarget.classList.add("active-link");
-    document.getElementById(tabname).classList.add("active-tab");
-}
+    <!-- Project Detail Modal -->
+    <div id="project-modal" class="modal" onclick="handleOutsideClick(event)">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modal-project-details" class="modal-body"></div>
+        </div>
+    </div>
 
-// Side Menu Script
-var sidemenu = document.getElementById("sidemenu");
-function openmenu() {
-    sidemenu.style.right = "0";
-}
-function closemenu() {
-    sidemenu.style.right = "-250px";
-}
-</script>
-<script>
-  const scriptURL = 'https://script.google.com/macros/s/AKfycbzOZHYkRVeuVsWqVNOusiPvdB0VyydUuT3ZheZWVd57cgJfH9vIm_SXUD5orRVZrqCS/exec'
-  const form = document.forms['submit-to-google-sheet']
-  const msg = document.getElementById("msg")
+    <!-- Education Section -->
+    <div id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education & Academic Journey</h2>
+            
+            <div class="edu-cert-grid">
+                <!-- Left Side: Education Timeline -->
+                <div class="edu-timeline">
+                    <div class="edu-item">
+                        <span class="edu-badge">Undergraduate Program</span>
+                        <h3>BSc (Hons) in Information Technology</h3>
+                        <div class="edu-school">Sri Lanka Institute of Information Technology (SLIIT)</div>
+                        <div class="edu-duration"><i class="far fa-calendar-alt"></i> 2024 – Present (Expected Graduation: 2028)</div>
+                        <div class="edu-details">
+                            Currently in Year 3, Semester 1. Specializing in Information Technology, focusing on software engineering principles, database engineering, system analysis, network communications, and web application design. Sourcing real-world applications to fulfill course objectives.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Side: Certifications -->
+                <div id="certifications" class="certifications-panel">
+                    <h3 class="cert-title-section">Professional Certifications</h3>
+                    <div class="cert-list">
+                        <!-- Cert 1 -->
+                        <div class="cert-card">
+                            <div class="cert-icon"><i class="fas fa-headset"></i></div>
+                            <div class="cert-details">
+                                <h4>Technical Support Fundamentals</h4>
+                                <p>Google • Coursera</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Cert 2 -->
+                        <div class="cert-card">
+                            <div class="cert-icon"><i class="fab fa-java"></i></div>
+                            <div class="cert-details">
+                                <h4>Programming with Java</h4>
+                                <p>Amazon Fulfillment Technologies & Robotics • Coursera</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Cert 3 -->
+                        <div class="cert-card">
+                            <div class="cert-icon"><i class="fas fa-cube"></i></div>
+                            <div class="cert-details">
+                                <h4>Introduction to Software Engineering</h4>
+                                <p>IBM • Coursera</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-  form.addEventListener('submit', e => {
-    e.preventDefault()
-    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-      .then(response => {
-        msg.innerHTML = "Message sent successfully"
-        setTimeout(function(){
-            msg.innerHTML = ""
-        },5000)
-        form.reset()
-      })
-      .catch(error => console.error('Error!', error.message))
-  })
-</script>
+    <!-- Contact Section -->
+    <div id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            
+            <div class="contact-grid">
+                <!-- Left Side: Direct Contact Details & QR -->
+                <div class="contact-info-panel">
+                    <div class="contact-cards-container">
+                        <!-- Location -->
+                        <div class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-card-details">
+                                <h4>Location</h4>
+                                <p>Kandy, Central Province, Sri Lanka</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-card-details">
+                                <h4>Email</h4>
+                                <p><a href="mailto:heshankanishka831@gmail.com">heshankanishka831@gmail.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Phone -->
+                        <div class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-card-details">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+94775776158">+94 77 577 6158</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- QR Code -->
+                    <div class="qr-card">
+                        <span class="qr-title">Portfolio QR Link</span>
+                        <div class="qr-code-box">
+                            <div id="qrcode"></div>
+                        </div>
+                        <span class="qr-caption">Scan to view my portfolio</span>
+                    </div>
+                </div>
+                
+                <!-- Right Side: Contact Form -->
+                <div class="contact-form-panel">
+                    <h3>Send Message</h3>
+                    <form name="submit-to-google-sheet" class="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Your Name</label>
+                            <input type="text" id="form-name" name="Name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Your Email</label>
+                            <input type="email" id="form-email" name="Email" placeholder="johndoe@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Your Message</label>
+                            <textarea id="form-message" name="Message" rows="5" placeholder="How can I help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <span id="msg" class="form-message"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-info">
+                    <h3>Heshan Kanishka Menikge</h3>
+                    <p>Information Technology Undergraduate @ SLIIT | Aspiring Software Developer</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#header">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Heshan Kanishka Menikge. All Rights Reserved.</p>
+                <div class="footer-social-icons">
+                    <a href="https://github.com/heshankanishka831-cmd" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/heshan-menikge" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Projects Data Sourced Directly from Verified Projects
+        const projectsData = [
+            {
+                id: 'vehicle-service',
+                title: 'Vehicle Service Management System',
+                category: 'full-stack',
+                type: 'Full-Stack Individual Project',
+                icon: 'fa-wrench',
+                tech: ['React.js', 'Laravel', 'MySQL', 'JavaScript'],
+                description: 'A comprehensive system for managing vehicle service bookings, appointments, and maintenance records with real-time status tracking.',
+                longDescription: 'This application was developed to modernize the workflow of vehicle service stations. It allows clients to schedule appointments, track their vehicle\'s service status in real-time, and view historical service records. On the administrative side, it provides mechanics and service advisors with job card management, billing/invoicing automation, and inventory tracking for spare parts.',
+                role: 'Full-Stack Developer (Individual Project)',
+                features: [
+                    'Customer booking portal and appointment scheduling',
+                    'Real-time service progress tracker for customers',
+                    'Admin dashboard with role-based access control (Admin, Advisor, Mechanic)',
+                    'Automated job card generation and spare parts inventory tracking',
+                    'Invoicing and billing system with PDF receipt generation',
+                    'AI Service Advisor integration using Gemini API to suggest maintenance based on diagnostics'
+                ],
+                implementation: 'Built with React.js for the dynamic, responsive frontend SPA, Laravel for the RESTful API backend, and MySQL for the database. Designed with JWT-based authentication and secure session management. Inertia.js was used to bridge React and Laravel.',
+                github: 'https://github.com/heshankanishka831-cmd/My-project-06',
+                demo: ''
+            },
+            {
+                id: 'rental-management',
+                title: 'Rental Management System',
+                category: 'full-stack',
+                type: 'Full-Stack Group Project',
+                icon: 'fa-key',
+                tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
+                description: 'A complete MERN stack application for managing property rentals, inventory, and user accounts with payment integration.',
+                longDescription: 'A comprehensive real estate and asset rental solution. The system automates the lease application lifecycle, coordinates tenant communications, and schedules maintenance. It features a robust multi-branch inventory tracking system that synchronizes assets across different physical locations.',
+                role: 'Branch & Inventory Management (Group Project)',
+                features: [
+                    'Multi-branch inventory synchronization and tracking',
+                    'Tenant lease agreement generator and electronic signature support',
+                    'Automated rent reminder notifications via email and SMS',
+                    'Dynamic search and advanced filters for rental listings',
+                    'Integrated payment gateways for digital transactions',
+                    'Interactive dashboard showing occupancy rates and revenue analytics'
+                ],
+                implementation: 'Developed using the MERN stack. React.js for the dynamic web portal, Node.js and Express.js for the backend API services, and MongoDB with Mongoose ODM for flexible document schema modeling. Implemented Redux for global state management.',
+                github: 'https://github.com/heshankanishka831-cmd/My-project-05',
+                demo: ''
+            },
+            {
+                id: 'rental-mobile',
+                title: 'Rental System Mobile Application',
+                category: 'mobile',
+                type: 'Mobile App Project',
+                icon: 'fa-mobile-alt',
+                tech: ['React Native', 'Expo Go', 'Node.js', 'Express.js', 'MongoDB'],
+                description: 'Cross-platform mobile application for rental management built with React Native and Expo Go.',
+                longDescription: 'A companion mobile application to the Rental Management System, allowing tenants to browse available properties, submit rent payments, and open support tickets. It also enables landlords and property managers to perform site inspections, manage inventory, and coordinate maintenance requests on-the-go.',
+                role: 'Mobile Developer (Group Project Integration)',
+                features: [
+                    'Native mobile interface with smooth gesture navigation',
+                    'Offline-first support with local storage caching',
+                    'Push notifications for payment reminders and ticket updates',
+                    'Camera integration for uploading maintenance proof and inspection photos',
+                    'GPS location tracking to locate properties and check in maintenance staff',
+                    'Biometric authentication (FaceID/Fingerprint) for quick access'
+                ],
+                implementation: 'Developed in React Native using Expo SDK. Utilized Axios to consume backend Node.js APIs, React Navigation for tab/stack routing, and AsyncStorage for local caching. Shared database structure with the MERN Web application.',
+                github: 'https://github.com/heshankanishka831-cmd/My-project-05',
+                demo: ''
+            },
+            {
+                id: 'e-passport',
+                title: 'Lanka E-Passport Issuing System',
+                category: 'web',
+                type: 'Group Project',
+                icon: 'fa-passport',
+                tech: ['Java Servlets', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+                description: 'A secure government-grade e-passport issuing system with document processing and authentication capabilities.',
+                longDescription: 'A secure, scalable government-grade application designed to automate and expedite the passport application, approval, and logistics process. The system ensures high data security and validation checks at each stage of approval, starting from regional offices to the central passport issuing authority.',
+                role: 'eLogistics Module Developer (Group Project)',
+                features: [
+                    'National identity database integration and citizen verification',
+                    'Automated background check queuing and verification status tracking',
+                    'Digital signature and biometric metadata binding',
+                    'Secure eLogistics pipeline for passport booklet tracking and delivery routing',
+                    'Audit log recorder tracking all administrative actions for high security'
+                ],
+                implementation: 'Built on Java EE architecture. Java Servlets and JSP handle the MVC controller and view layers, with direct JDBC connectivity to a MySQL database. Structured security protocols were implemented to prevent unauthorized access and SQL injection.',
+                github: 'https://github.com/heshankanishka831-cmd/My-project-04',
+                demo: ''
+            },
+            {
+                id: 'course-recommendation',
+                title: 'Online Course Recommendation System',
+                category: 'ai-ml',
+                type: 'AI / Machine Learning Project',
+                icon: 'fa-graduation-cap',
+                tech: ['Python', 'Pandas', 'NumPy', 'Scikit-learn'],
+                description: 'Intelligent recommendation engine using Decision Tree algorithm with 92.56% accuracy for course suggestions.',
+                longDescription: 'An AI-powered recommendation engine designed to guide students in selecting relevant courses based on their background, interests, academic scores, and career goals. Using machine learning classifiers, it matches student profiles with courses that maximize their probability of success.',
+                role: 'Machine Learning Developer (Individual Project)',
+                features: [
+                    'Data preprocessing and feature engineering of student academic records',
+                    'Model training using Decision Trees, Random Forests, and SVMs',
+                    'Hyperparameter tuning achieving a verified Decision Tree accuracy of 92.56%',
+                    'Interactive prediction API suggesting top 5 courses based on user input',
+                    'Data visualization plots showing career pathways and feature importances'
+                ],
+                implementation: 'Developed in Python using Jupyter Notebooks. Sourced datasets were cleaned with Pandas and NumPy. Model training and evaluation were executed using Scikit-learn. The final model was serialized and deployed using Flask as a web API.',
+                github: 'https://github.com/heshankanishka831-cmd',
+                demo: ''
+            },
+            {
+                id: 'fitness-center',
+                title: 'Fitness Center Membership Management System',
+                category: 'web',
+                type: 'Group Project',
+                icon: 'fa-dumbbell',
+                tech: ['Java', 'Spring Boot', 'Thymeleaf', 'HTML', 'CSS', 'Bootstrap'],
+                description: 'Complete membership management system with subscription handling, billing, and member tracking.',
+                longDescription: 'An enterprise-grade system for fitness clubs to manage member check-ins, class schedules, personal training assignments, and subscription billings. It features automated recurring payments and member profile tracking.',
+                role: 'Backend & Security Developer (Group Project)',
+                features: [
+                    'Member check-in system with RFID/QR-code scanning support',
+                    'Class scheduling and personal trainer booking calendar',
+                    'Automated billing, subscription renewal alerts, and payment history',
+                    'Admin reports displaying attendance, membership retention, and revenue projections',
+                    'Responsive customer portal built with Thymeleaf'
+                ],
+                implementation: 'Built with Java Spring Boot backend framework. Utilized Spring Security for robust authentication and authorization. Used JPA/Hibernate for database operations with a MySQL database. Front-end dynamic pages rendered with Thymeleaf template engine.',
+                github: 'https://github.com/heshankanishka831-cmd/My-project-02',
+                demo: ''
+            },
+            {
+                id: 'quiz-app',
+                title: 'General Knowledge Quiz Application',
+                category: 'web',
+                type: 'Individual Project',
+                icon: 'fa-brain',
+                tech: ['JavaScript', 'HTML5', 'CSS3'],
+                description: 'Interactive web-based quiz application with multiple choice questions, scoring system, and real-time feedback.',
+                longDescription: 'A gamified general knowledge quiz web application featuring timer challenges, score boards, and categorized trivia. Focuses on smooth user experience, clean animations, and responsive layout.',
+                role: 'Frontend Developer (Individual Project)',
+                features: [
+                    'Categorized question pools with randomized question ordering',
+                    'Interactive timer for speed rounds',
+                    'Real-time feedback on answers with detailed explanations',
+                    'Local storage integration to persist high scores and user statistics',
+                    'Sharing capabilities for quiz results and achievements'
+                ],
+                implementation: 'Developed using pure Vanilla JavaScript, HTML5, and CSS3. Leveraged CSS transitions for animations, and local storage Web APIs to manage persistent scores without backend dependencies.',
+                github: 'https://github.com/heshankanishka831-cmd/-My-project-03',
+                demo: 'https://my-project-03-eta.vercel.app/'
+            },
+            {
+                id: 'greenhouse-iot',
+                title: 'Greenhouse Automation System',
+                category: 'iot',
+                type: 'IoT Project',
+                icon: 'fa-leaf',
+                tech: ['Arduino', 'Sensors', 'C/C++'],
+                description: 'Automated greenhouse control system monitoring soil moisture, humidity, and environmental conditions.',
+                longDescription: 'An IoT solution designed to automate crop cultivation inside greenhouses. The system monitors ambient temperature, relative humidity, and soil moisture. When thresholds are crossed, it automatically activates solenoids for watering and fans for ventilation.',
+                role: 'Hardware & IoT Developer (Individual Project)',
+                features: [
+                    'Real-time telemetry collection for moisture, temperature, and humidity',
+                    'Automated irrigation triggering via relay valves and soil sensors',
+                    'Ventilation control based on temperature and humidity thresholds',
+                    'Serial connection logging and telemetry graphing dashboards',
+                    'Low power optimization for battery-operated remote deployment'
+                ],
+                implementation: 'Built using an Arduino microcontroller programmed in C/C++. Wired with analog soil moisture sensors, DHT11 temperature/humidity sensors, LCD displays, and 5V relays. Calibrated threshold algorithms for precision plant care.',
+                github: 'https://github.com/heshankanishka831-cmd',
+                demo: ''
+            }
+        ];
+
+        // Mobile Menu Controls
+        const sidemenu = document.getElementById('sidemenu');
+        function openmenu() {
+            sidemenu.style.right = '0';
+        }
+        function closemenu() {
+            sidemenu.style.right = '-280px';
+        }
+
+        // Render Project Cards dynamically
+        function renderProjects() {
+            const grid = document.getElementById('projects-grid');
+            grid.innerHTML = '';
+            
+            projectsData.forEach((project, index) => {
+                const card = document.createElement('div');
+                card.className = `project-card`;
+                card.setAttribute('data-category', project.category);
+                
+                card.innerHTML = `
+                    <div class="project-image-placeholder">
+                        <i class="fas ${project.icon}"></i>
+                        <span class="project-cat-badge">${project.category.replace('-', ' ')}</span>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-type-label">${project.type}</span>
+                        <h3>${project.title}</h3>
+                        <p>${project.description}</p>
+                        <div class="project-card-role"><strong>Role:</strong> ${project.role.split(' (')[0]}</div>
+                        <div class="project-card-tech">
+                            ${project.tech.map(t => `<span>${t}</span>`).join('')}
+                        </div>
+                        <div class="project-footer">
+                            <button onclick="openModal(${index})" class="btn btn-secondary"><i class="fas fa-circle-info"></i> Details</button>
+                            <a href="${project.github}" target="_blank" class="btn btn-primary" style="padding: 8px 12px; font-size: 13px; font-weight: 500;">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Project Filtering Logic
+        function filterProjects(category, btn) {
+            // Toggle active filter button style
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            
+            // Filter project cards
+            const cards = document.querySelectorAll('.project-card');
+            cards.forEach(card => {
+                const cat = card.getAttribute('data-category');
+                if (category === 'all' || cat === category) {
+                    card.classList.remove('hidden');
+                    card.style.animation = 'slideInUp 0.4s ease forwards';
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // Modal Operations
+        const modal = document.getElementById('project-modal');
+        const modalDetails = document.getElementById('modal-project-details');
+
+        function openModal(index) {
+            const project = projectsData[index];
+            
+            modalDetails.innerHTML = `
+                <div class="modal-header-section">
+                    <span class="modal-category">${project.category.replace('-', ' ')}</span>
+                    <h2>${project.title}</h2>
+                    <span class="modal-project-type">${project.type}</span>
+                </div>
+                
+                <div class="modal-section">
+                    <h4>Overview</h4>
+                    <p class="modal-desc-long">${project.longDescription}</p>
+                </div>
+                
+                <div class="modal-section">
+                    <h4>Key Features & Functionalities</h4>
+                    <ul class="modal-features-list">
+                        ${project.features.map(f => `<li>${f}</li>`).join('')}
+                    </ul>
+                </div>
+                
+                <div class="modal-section">
+                    <h4>My Role & Contribution</h4>
+                    <div class="modal-role-box">
+                        <p><strong>${project.role}</strong></p>
+                        <p style="margin-top: 8px;">Responsible for designing, coding, testing, and verifying the application architecture and features associated with this scope.</p>
+                    </div>
+                </div>
+                
+                <div class="modal-section">
+                    <h4>Technical Implementation</h4>
+                    <p class="modal-desc-long" style="margin-bottom: 15px;">${project.implementation}</p>
+                    <div class="modal-tech-list">
+                        ${project.tech.map(t => `<span>${t}</span>`).join('')}
+                    </div>
+                </div>
+                
+                <div class="modal-links-section">
+                    <a href="${project.github}" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-github"></i> View GitHub Repository
+                    </a>
+                    ${project.demo ? `
+                    <a href="${project.demo}" target="_blank" class="btn btn-secondary">
+                        <i class="fas fa-external-link-alt"></i> View Live Demo
+                    </a>` : ''}
+                </div>
+            `;
+            
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Stop body scrolling
+        }
+
+        function closeModal() {
+            modal.classList.remove('active');
+            document.body.style.overflow = ''; // Restore body scrolling
+        }
+
+        function handleOutsideClick(event) {
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+
+        function initWelcomeScreen() {
+            const welcomeScreen = document.getElementById('welcome-screen');
+            const enterButton = document.getElementById('enter-portfolio');
+            const entryTransition = document.getElementById('entry-transition');
+
+            enterButton.addEventListener('click', () => {
+                const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                entryTransition.classList.add('is-active');
+                document.body.classList.add('portfolio-revealing');
+                welcomeScreen.classList.add('is-leaving');
+                document.body.classList.remove('entry-pending');
+                window.setTimeout(() => welcomeScreen.remove(), reducedMotion ? 40 : 420);
+                window.setTimeout(() => {
+                    entryTransition.classList.remove('is-active');
+                    document.body.classList.remove('portfolio-revealing');
+                    entryTransition.remove();
+                }, reducedMotion ? 80 : 1050);
+            }, { once: true });
+        }
+
+        function initMotion() {
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+            document.body.classList.add('motion-ready');
+
+            const revealGroups = document.querySelectorAll('.about-cards, .skills-grid, .projects-grid, .cert-list, .contact-cards-container, .contact-form');
+            revealGroups.forEach(group => {
+                group.classList.add('reveal-group');
+                Array.from(group.children).forEach((child, index) => {
+                    child.classList.add('reveal-target');
+                    child.style.setProperty('--reveal-index', index);
+                });
+            });
+
+            const revealTargets = document.querySelectorAll('.section-title, .about-grid, .skills-grid, .project-filters, .projects-grid, .edu-cert-grid, .contact-grid, .footer, .reveal-target');
+            if (reducedMotion) {
+                revealTargets.forEach(target => target.classList.add('revealed'));
+            } else {
+                const observer = new IntersectionObserver(entries => {
+                    entries.forEach(entry => {
+                        if (!entry.isIntersecting) return;
+                        entry.target.classList.add('revealed');
+                        observer.unobserve(entry.target);
+                    });
+                }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+                revealTargets.forEach(target => observer.observe(target));
+            }
+
+            const updateNavbar = () => {
+                const navbar = document.querySelector('nav');
+                navbar.classList.toggle('nav-scrolled', window.scrollY > 50);
+                const sections = document.querySelectorAll('#header, .section, #certifications');
+                let activeId = 'header';
+                sections.forEach(section => {
+                    const sectionTop = section.getBoundingClientRect().top + window.scrollY;
+                    if (window.scrollY + 180 >= sectionTop) activeId = section.id;
+                });
+                document.querySelectorAll('#nav-menu a[href^="#"]').forEach(link => {
+                    link.classList.toggle('nav-active', link.getAttribute('href') === `#${activeId}`);
+                });
+            };
+            window.addEventListener('scroll', updateNavbar, { passive: true });
+            updateNavbar();
+
+            if (finePointer && !reducedMotion) {
+                const hero = document.querySelector('.hero-photo');
+                let framePending = false;
+                let parallaxX = 0;
+                let parallaxY = 0;
+                document.addEventListener('pointermove', event => {
+                    if (!hero) return;
+                    parallaxX = (event.clientX / window.innerWidth - 0.5) * 4;
+                    parallaxY = (event.clientY / window.innerHeight - 0.5) * 3;
+                    if (framePending) return;
+                    framePending = true;
+                    requestAnimationFrame(() => {
+                        hero.style.setProperty('--hero-x', `${parallaxX}px`);
+                        hero.style.setProperty('--hero-y', `${parallaxY}px`);
+                        framePending = false;
+                    });
+                }, { passive: true });
+            }
+        }
+
+        // Initialize dynamic components on load
+        document.addEventListener('DOMContentLoaded', function() {
+            initWelcomeScreen();
+
+            // Render the project list
+            renderProjects();
+            
+            // Render the dynamic QR Code pointing to the Vercel app
+            const qrContainer = document.getElementById('qrcode');
+            if (qrContainer) {
+                new QRCode(qrContainer, {
+                    text: 'https://my-project-01-three.vercel.app/',
+                    width: 120,
+                    height: 120,
+                    colorDark: '#174A7A', // Matches the navy primary accent
+                    colorLight: '#ffffff',
+                    correctLevel: QRCode.CorrectLevel.H
+                });
+            }
+
+            initMotion();
+            
+            // Header / Navbar scroll styling effect
+            window.addEventListener('scroll', () => {
+                const navbar = document.querySelector('nav');
+                if (window.scrollY > 50) {
+                    navbar.style.padding = '14px 0';
+                    navbar.style.boxShadow = 'var(--shadow-md)';
+                } else {
+                    navbar.style.padding = '24px 0';
+                    navbar.style.boxShadow = 'none';
+                }
+            });
+        });
+
+        // Contact Form Submission (Integrates existing Google Sheet endpoint)
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzOZHYkRVeuVsWqVNOusiPvdB0VyydUuT3ZheZWVd57cgJfH9vIm_SXUD5orRVZrqCS/exec';
+        const form = document.forms['submit-to-google-sheet'];
+        const msg = document.getElementById('msg');
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            msg.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending message...';
+            msg.style.color = 'var(--secondary)';
+            
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = '<i class="fas fa-check-circle"></i> Message sent successfully!';
+                    msg.style.color = 'var(--secondary)';
+                    setTimeout(function() {
+                        msg.innerHTML = '';
+                    }, 5000);
+                    form.reset();
+                })
+                .catch(error => {
+                    msg.innerHTML = '<i class="fas fa-exclamation-triangle"></i> Error sending message. Please try again.';
+                    msg.style.color = 'var(--text-muted)';
+                    console.error('Error!', error.message);
+                });
+        });
+    </script>
 </body>
 </html>
